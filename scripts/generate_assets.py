@@ -244,6 +244,16 @@ def render_icon(icon_name: str, color: str) -> str:
           <circle cx="15.8" cy="12" r="1" fill="{color}"/>
           <circle cx="17.6" cy="13.7" r="1" fill="{color}"/>
         """,
+        "grid": f"""
+          <rect x="4" y="4" width="6.5" height="6.5" rx="1.6" fill="none" stroke="{color}" stroke-width="1.8"/>
+          <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6" fill="none" stroke="{color}" stroke-width="1.8"/>
+          <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6" fill="none" stroke="{color}" stroke-width="1.8"/>
+          <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6" fill="none" stroke="{color}" stroke-width="1.8"/>
+        """,
+        "note": f"""
+          <path d="M6 3.5h8.5L19 8v12.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20.5v-15A2 2 0 0 1 6 3.5z" fill="none" stroke="{color}" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M14 3.5V8.5h5M8.5 12.5h7M8.5 16h5" fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        """,
     }
     return icons.get(icon_name, icons["code"]).strip()
 
@@ -597,6 +607,7 @@ def build_project_card(proj: dict[str, Any], index: int, theme_name: str) -> str
     tag_w = round(approx_text_width(proj["tag"], 11.0, mono=True) + 26)
     tag_x = w - 20 - tag_w
 
+    name_size = 16.2 if len(proj["name"]) > 15 else 18
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(proj['name'])} — {esc(proj['tag'])}">
   <defs>
     <clipPath id="projClip">
@@ -630,7 +641,7 @@ def build_project_card(proj: dict[str, Any], index: int, theme_name: str) -> str
     <g transform="translate(27, 27)">
       {icon_svg}
     </g>
-    <text x="70" y="45" font-family="{FONT_SANS}" font-size="18" font-weight="700" letter-spacing="-0.2" fill="{t['text_primary']}">{esc(proj['name'])}</text>
+    <text x="70" y="45" font-family="{FONT_SANS}" font-size="{name_size}" font-weight="700" letter-spacing="-0.2" fill="{t['text_primary']}">{esc(proj['name'])}</text>
 
     <!-- Language / Category Pill -->
     <g transform="translate({tag_x}, 27)">

@@ -56,7 +56,7 @@
   <img alt="" src="./assets/divider-dark.svg" width="100%">
 </picture>
 
-### Featured Builds & Experiments
+### Featured Builds
 
 <p align="center">
   <a href="https://zachofalltrade.com/">
@@ -66,45 +66,45 @@
       <img alt="ZachOS — zachofalltrade.com" src="./assets/proj-zachos-dark.svg" width="48.5%">
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/lildobber13/case_spinner">
+  <a href="https://lildobber13.github.io/case_spinner/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-case-spinner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/proj-case-spinner-light.svg">
-      <img alt="case_spinner — Get a client. Get a problem. Fix it with AI." src="./assets/proj-case-spinner-dark.svg" width="48.5%">
+      <img alt="Case Spinner — Get a client. Get a problem. Fix it with AI." src="./assets/proj-case-spinner-dark.svg" width="48.5%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lildobber13/Tokenizer">
+  <a href="https://nerdroom.zachofalltrade.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-tokenizer-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-tokenizer-light.svg">
-      <img alt="Tokenizer — Python AI Utility" src="./assets/proj-tokenizer-dark.svg" width="48.5%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-nerdroom-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-nerdroom-light.svg">
+      <img alt="Nerdroom — nerdroom.zachofalltrade.com" src="./assets/proj-nerdroom-dark.svg" width="48.5%">
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/lildobber13/trail-app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-trail-app-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-trail-app-light.svg">
-      <img alt="trail-app — TypeScript" src="./assets/proj-trail-app-dark.svg" width="48.5%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/lildobber13/speedr">
+  <a href="https://speedr.zachofalltrade.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-speedr-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/proj-speedr-light.svg">
-      <img alt="speedr — TypeScript" src="./assets/proj-speedr-dark.svg" width="48.5%">
+      <img alt="Speedr — speedr.zachofalltrade.com" src="./assets/proj-speedr-dark.svg" width="48.5%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://neverendingbacklog.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-never-ending-backlog-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-never-ending-backlog-light.svg">
+      <img alt="Never Ending Backlog — neverendingbacklog.com" src="./assets/proj-never-ending-backlog-dark.svg" width="48.5%">
     </picture>
   </a>&nbsp;
-  <a href="https://github.com/lildobber13/IBMsum">
+  <a href="https://passinote.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-ibmsum-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-ibmsum-light.svg">
-      <img alt="IBMsum — IBM Lorem Ipsum Generator" src="./assets/proj-ibmsum-dark.svg" width="48.5%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-passinote-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-passinote-light.svg">
+      <img alt="Passinote — passinote.com" src="./assets/proj-passinote-dark.svg" width="48.5%">
     </picture>
   </a>
 </p>

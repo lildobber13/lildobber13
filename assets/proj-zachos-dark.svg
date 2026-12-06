@@ -69,8 +69,8 @@
     </g>
 
     <!-- Description -->
-    <text x="22" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#cbd5e1">Interactive retro desktop featuring Forg3d,</text>
-    <text x="22" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#94a3b8">MotionDeck Studio, ghstwrtr, Speedr &amp; more.</text>
+    <text x="22" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#cbd5e1">Interactive retro computer desktop featuring</text>
+    <text x="22" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#94a3b8">my apps, interactive mini-games &amp; hidden secrets.</text>
 
     <!-- Footer path -->
     <line x1="22" y1="115" x2="406" y2="115" stroke="rgba(186, 230, 253, 0.22)" stroke-width="0.9"/>
