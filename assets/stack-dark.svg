@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 158" width="900" height="158" role="img" aria-label="Curiosity Stack and Toolbox">
+  <defs>
+    <clipPath id="stackClip">
+      <rect x="0.5" y="0.5" width="899" height="157" rx="18"/>
+    </clipPath>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1727"/>
+      <stop offset="100%" stop-color="#102137"/>
+    </linearGradient>
+    <radialGradient id="stackGlow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 40px); }
+      50%  { transform: translate(-9px, 79px); }
+      75%  { transform: translate(13px, 118px); opacity: 0.88; }
+      100% { transform: translate(-4px, 182px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 40px); }
+      55%  { transform: translate(10px, 79px); }
+      80%  { transform: translate(-8px, 118px); opacity: 0.68; }
+      100% { transform: translate(6px, 182px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 79px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 182px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#stackClip)">
+    <rect width="900" height="158" fill="url(#stackBg)"/>
+    <rect width="900" height="158" fill="url(#stackGlow)"/>
+
+    <text x="28" y="34" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#7dd3fc">CURIOSITY STACK  //  WHAT I BUILD WITH</text>
+    <text x="872" y="34" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">"yeah, I'll figure it out"</text>
+
+    <g><g transform="translate(28, 58)"><rect width="112" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#38bdf8"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">TypeScript</text></g>
+      <g transform="translate(152, 58)"><rect width="84" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#34d399"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Python</text></g>
+      <g transform="translate(248, 58)"><rect width="112" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#fbbf24"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">JavaScript</text></g>
+      <g transform="translate(372, 58)"><rect width="112" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#f472b6"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">HTML &amp; CSS</text></g>
+      <g transform="translate(496, 58)"><rect width="112" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#818cf8"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Modern Web</text></g></g>
+    <g><g transform="translate(28, 104)"><rect width="126" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#2dd4bf"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">AI Workflows</text></g>
+      <g transform="translate(166, 104)"><rect width="175" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#60a5fa"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Retro / Creative UI</text></g>
+      <g transform="translate(353, 104)"><rect width="161" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#a78bfa"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Rapid Prototyping</text></g>
+      <g transform="translate(526, 104)"><rect width="182" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1.1"/><circle cx="15" cy="17" r="4.2" fill="#fb923c"/><text x="27" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">3D Printing &amp; Making</text></g></g>
+
+    <g><circle cx="182.6" cy="0" r="1.11" fill="#bae6fd" style="animation: snowC 15.37s linear -14.14s infinite;" />
+    <circle cx="147.8" cy="0" r="1.97" fill="#f8fafc" style="animation: snowB 10.97s linear -8.26s infinite;" />
+    <circle cx="537.1" cy="0" r="2.33" fill="#f8fafc" style="animation: snowA 6.44s linear -0.22s infinite;" />
+    <circle cx="437.9" cy="0" r="1.03" fill="#bae6fd" style="animation: snowC 16.06s linear -2.01s infinite;" />
+    <circle cx="298.4" cy="0" r="2.14" fill="#f8fafc" style="animation: snowB 12.39s linear -5.13s infinite;" />
+    <circle cx="238.3" cy="0" r="2.72" fill="#f8fafc" style="animation: snowA 8.82s linear -5.59s infinite;" />
+    <circle cx="673.2" cy="0" r="1.48" fill="#bae6fd" style="animation: snowC 12.37s linear -8.08s infinite;" />
+    <circle cx="209.1" cy="0" r="1.86" fill="#f8fafc" style="animation: snowB 9.93s linear -7.20s infinite;" />
+    <circle cx="138.5" cy="0" r="3.22" fill="#f8fafc" style="animation: snowA 9.22s linear -2.81s infinite;" />
+    <circle cx="676.1" cy="0" r="1.17" fill="#bae6fd" style="animation: snowC 16.96s linear -3.31s infinite;" />
+    <circle cx="611.6" cy="0" r="2.38" fill="#f8fafc" style="animation: snowB 11.72s linear -3.16s infinite;" />
+    <circle cx="206.5" cy="0" r="2.45" fill="#f8fafc" style="animation: snowA 6.95s linear -3.70s infinite;" />
+    <circle cx="197.4" cy="0" r="1.47" fill="#bae6fd" style="animation: snowC 16.09s linear -12.39s infinite;" />
+    <circle cx="876.1" cy="0" r="2.45" fill="#f8fafc" style="animation: snowB 10.34s linear -6.27s infinite;" />
+    <circle cx="858.9" cy="0" r="3.20" fill="#f8fafc" style="animation: snowA 7.74s linear -4.96s infinite;" />
+    <circle cx="477.8" cy="0" r="1.41" fill="#bae6fd" style="animation: snowC 13.67s linear -11.97s infinite;" />
+    <circle cx="625.2" cy="0" r="2.21" fill="#f8fafc" style="animation: snowB 12.65s linear -5.46s infinite;" />
+    <circle cx="175.9" cy="0" r="3.25" fill="#f8fafc" style="animation: snowA 8.88s linear -2.68s infinite;" /></g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="156.5" rx="18" fill="none" stroke="rgba(148, 197, 238, 0.24)" stroke-width="1.3"/>
+</svg>

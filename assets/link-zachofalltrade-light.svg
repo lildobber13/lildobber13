@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 88" width="428" height="88" role="img" aria-label="zachofalltrade.com — ZachOS · Interactive Retro Desktop Portfolio">
+  <defs>
+    <clipPath id="linkClip">
+      <rect x="0.5" y="0.5" width="427" height="87" rx="15"/>
+    </clipPath>
+    <linearGradient id="linkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f9fe"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="linkGlow" cx="12%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 22px); }
+      50%  { transform: translate(-9px, 44px); }
+      75%  { transform: translate(13px, 66px); opacity: 0.88; }
+      100% { transform: translate(-4px, 112px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 22px); }
+      55%  { transform: translate(10px, 44px); }
+      80%  { transform: translate(-8px, 66px); opacity: 0.68; }
+      100% { transform: translate(6px, 112px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 44px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 112px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#linkClip)">
+    <rect width="428" height="88" fill="url(#linkBg)"/>
+    <rect width="428" height="88" fill="url(#linkGlow)"/>
+
+    <!-- Left icy accent bar -->
+    <rect x="0" y="16" width="3.5" height="56" rx="2" fill="#38bdf8"/>
+
+    <!-- Icon glass tile -->
+    <rect x="20" y="20" width="48" height="48" rx="13" fill="rgba(255, 255, 255, 0.82)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <g transform="translate(32, 32)">
+      <rect x="3" y="4" width="18" height="12" rx="2.2" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+          <line x1="3" y1="8.2" x2="21" y2="8.2" stroke="#38bdf8" stroke-width="1.4" opacity="0.7"/>
+          <circle cx="6" cy="6.1" r="0.8" fill="#38bdf8"/>
+          <circle cx="8.6" cy="6.1" r="0.8" fill="#38bdf8"/>
+          <path d="M8.5 20h7M12 16v4" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="82" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">zachofalltrade.com</text>
+    <text x="82" y="60" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b">ZachOS · Interactive Retro Desktop Portfolio</text>
+
+    <!-- Subtle top-right external arrow -->
+    <path d="M398 24h8v8M406 24l-8.5 8.5" fill="none" stroke="#64748b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+
+    <!-- Micro snowfall -->
+    <g>
+      <circle cx="167.9" cy="0" r="1.48" fill="#7dd3fc" style="animation: snowC 16.36s linear -6.63s infinite;" />
+    <circle cx="81.3" cy="0" r="1.62" fill="#ffffff" style="animation: snowB 9.81s linear -0.39s infinite;" />
+    <circle cx="68.3" cy="0" r="3.00" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.69s linear -6.53s infinite;" />
+    <circle cx="63.7" cy="0" r="1.05" fill="#7dd3fc" style="animation: snowC 12.78s linear -5.27s infinite;" />
+    <circle cx="69.6" cy="0" r="2.30" fill="#ffffff" style="animation: snowB 11.12s linear -11.11s infinite;" />
+    <circle cx="127.0" cy="0" r="3.54" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.16s linear -5.59s infinite;" />
+    <circle cx="350.5" cy="0" r="1.21" fill="#7dd3fc" style="animation: snowC 13.90s linear -0.08s infinite;" />
+    <circle cx="272.1" cy="0" r="2.05" fill="#ffffff" style="animation: snowB 11.39s linear -0.14s infinite;" />
+    <circle cx="21.7" cy="0" r="3.26" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.00s linear -6.90s infinite;" />
+    <circle cx="283.9" cy="0" r="1.12" fill="#7dd3fc" style="animation: snowC 16.79s linear -13.02s infinite;" />
+    <circle cx="231.5" cy="0" r="2.46" fill="#ffffff" style="animation: snowB 12.56s linear -9.83s infinite;" />
+    <circle cx="345.7" cy="0" r="3.21" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.92s linear -2.80s infinite;" />
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="426.5" height="86.5" rx="15" fill="none" stroke="rgba(2, 132, 199, 0.20)" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="900" height="126" role="img" aria-label="Winter Footer">
+  <defs>
+    <clipPath id="footClip">
+      <rect x="0.5" y="0.5" width="899" height="125" rx="18"/>
+    </clipPath>
+    <linearGradient id="footSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dceefa"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+    <radialGradient id="footAurora" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 32px); }
+      50%  { transform: translate(-9px, 63px); }
+      75%  { transform: translate(13px, 94px); opacity: 0.88; }
+      100% { transform: translate(-4px, 150px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 32px); }
+      55%  { transform: translate(10px, 63px); }
+      80%  { transform: translate(-8px, 94px); opacity: 0.68; }
+      100% { transform: translate(6px, 150px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 63px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 150px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="126" fill="url(#footSky)"/>
+    <rect width="900" height="126" fill="url(#footAurora)"/>
+
+    <!-- Rolling snowy hills -->
+    <path d="M 0 126 L 0 92 Q 210 68, 450 92 T 900 86 L 900 126 Z" fill="#d6ebfa"/>
+    <g transform="translate(44.0, 108.0) scale(0.72)"><polygon points="0,-54 -15,-28 -7,-28 -20,-4 -10,-4 -24,20 24,20 10,-4 20,-4 7,-28 15,-28" fill="#6489a8"/><polyline points="-9,-37 0,-54 9,-37" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="-13,-14 0,-32 13,-14" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/></g>
+    <g transform="translate(78.0, 114.0) scale(0.54)"><polygon points="0,-54 -15,-28 -7,-28 -20,-4 -10,-4 -24,20 24,20 10,-4 20,-4 7,-28 15,-28" fill="#6489a8"/><polyline points="-9,-37 0,-54 9,-37" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="-13,-14 0,-32 13,-14" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/></g>
+    <g transform="translate(822.0, 114.0) scale(0.56)"><polygon points="0,-54 -15,-28 -7,-28 -20,-4 -10,-4 -24,20 24,20 10,-4 20,-4 7,-28 15,-28" fill="#6489a8"/><polyline points="-9,-37 0,-54 9,-37" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="-13,-14 0,-32 13,-14" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/></g>
+    <g transform="translate(858.0, 108.0) scale(0.74)"><polygon points="0,-54 -15,-28 -7,-28 -20,-4 -10,-4 -24,20 24,20 10,-4 20,-4 7,-28 15,-28" fill="#6489a8"/><polyline points="-9,-37 0,-54 9,-37" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="-13,-14 0,-32 13,-14" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/></g>
+    <path d="M 0 126 L 0 104 Q 240 88, 460 106 T 900 100 L 900 126 Z" fill="#e9f5fe"/>
+    <path d="M 0 104 Q 240 88, 460 106 T 900 100" fill="none" stroke="rgba(255, 255, 255, 0.92)" stroke-width="1.8"/>
+
+    <!-- Center cozy sign-off -->
+    <text x="450" y="50" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.2" fill="#0f172a">Stay curious. Stay warm.</text>
+    <text x="450" y="74" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0284c7">Explore more at zachofalltrade.com  ·  Detroit, MI</text>
+
+    <g><circle cx="193.6" cy="0" r="1.28" fill="#7dd3fc" style="animation: snowC 16.89s linear -4.00s infinite;" />
+    <circle cx="679.3" cy="0" r="1.86" fill="#ffffff" style="animation: snowB 10.19s linear -10.11s infinite;" />
+    <circle cx="462.3" cy="0" r="2.61" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 8.17s linear -6.55s infinite;" />
+    <circle cx="835.7" cy="0" r="1.04" fill="#7dd3fc" style="animation: snowC 15.66s linear -6.10s infinite;" />
+    <circle cx="218.4" cy="0" r="2.31" fill="#ffffff" style="animation: snowB 10.87s linear -0.49s infinite;" />
+    <circle cx="838.2" cy="0" r="3.05" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.28s linear -0.96s infinite;" />
+    <circle cx="804.1" cy="0" r="1.19" fill="#7dd3fc" style="animation: snowC 13.15s linear -8.90s infinite;" />
+    <circle cx="133.1" cy="0" r="1.86" fill="#ffffff" style="animation: snowB 12.05s linear -3.18s infinite;" />
+    <circle cx="28.8" cy="0" r="2.97" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 8.32s linear -1.22s infinite;" />
+    <circle cx="551.8" cy="0" r="1.09" fill="#7dd3fc" style="animation: snowC 12.06s linear -4.13s infinite;" />
+    <circle cx="188.9" cy="0" r="1.83" fill="#ffffff" style="animation: snowB 12.04s linear -0.22s infinite;" />
+    <circle cx="514.3" cy="0" r="2.81" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.98s linear -1.89s infinite;" />
+    <circle cx="580.0" cy="0" r="1.35" fill="#7dd3fc" style="animation: snowC 12.14s linear -5.93s infinite;" />
+    <circle cx="755.9" cy="0" r="1.90" fill="#ffffff" style="animation: snowB 9.36s linear -1.45s infinite;" />
+    <circle cx="744.1" cy="0" r="3.02" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.33s linear -0.39s infinite;" />
+    <circle cx="871.9" cy="0" r="1.28" fill="#7dd3fc" style="animation: snowC 13.97s linear -11.03s infinite;" />
+    <circle cx="293.6" cy="0" r="2.46" fill="#ffffff" style="animation: snowB 10.67s linear -3.31s infinite;" />
+    <circle cx="42.7" cy="0" r="3.19" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.46s linear -1.78s infinite;" />
+    <circle cx="423.0" cy="0" r="1.24" fill="#7dd3fc" style="animation: snowC 17.72s linear -10.47s infinite;" />
+    <circle cx="722.7" cy="0" r="1.81" fill="#ffffff" style="animation: snowB 12.33s linear -9.17s infinite;" />
+    <circle cx="99.2" cy="0" r="3.03" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.26s linear -0.15s infinite;" />
+    <circle cx="642.8" cy="0" r="1.58" fill="#7dd3fc" style="animation: snowC 14.90s linear -10.97s infinite;" />
+    <circle cx="269.5" cy="0" r="1.97" fill="#ffffff" style="animation: snowB 11.92s linear -6.99s infinite;" />
+    <circle cx="637.5" cy="0" r="3.14" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 8.35s linear -0.96s infinite;" />
+    <circle cx="447.0" cy="0" r="1.19" fill="#7dd3fc" style="animation: snowC 13.66s linear -3.72s infinite;" />
+    <circle cx="265.0" cy="0" r="1.68" fill="#ffffff" style="animation: snowB 9.45s linear -2.57s infinite;" /></g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="124.5" rx="18" fill="none" stroke="rgba(2, 132, 199, 0.20)" stroke-width="1.3"/>
+</svg>

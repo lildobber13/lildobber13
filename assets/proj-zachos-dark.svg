@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 146" width="428" height="146" role="img" aria-label="ZachOS — Portfolio OS">
+  <defs>
+    <clipPath id="projClip">
+      <rect x="0.5" y="0.5" width="427" height="145" rx="16"/>
+    </clipPath>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1727"/>
+      <stop offset="100%" stop-color="#102137"/>
+    </linearGradient>
+    <radialGradient id="projGlow" cx="92%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFrost" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#f8fafc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 36px); }
+      50%  { transform: translate(-9px, 73px); }
+      75%  { transform: translate(13px, 110px); opacity: 0.88; }
+      100% { transform: translate(-4px, 170px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 36px); }
+      55%  { transform: translate(10px, 73px); }
+      80%  { transform: translate(-8px, 110px); opacity: 0.68; }
+      100% { transform: translate(6px, 170px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 73px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 170px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#projClip)">
+    <rect width="428" height="146" fill="url(#projBg)"/>
+    <rect width="428" height="146" fill="url(#projGlow)"/>
+    <rect x="0" y="0" width="428" height="2.4" fill="url(#topFrost)"/>
+
+    <!-- Icon + Project Name -->
+    <rect x="20" y="20" width="38" height="38" rx="10" fill="rgba(255, 255, 255, 0.05)" stroke="#38bdf8" stroke-opacity="0.36" stroke-width="1.1"/>
+    <g transform="translate(27, 27)">
+      <rect x="3" y="4" width="18" height="12" rx="2.2" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+          <line x1="3" y1="8.2" x2="21" y2="8.2" stroke="#38bdf8" stroke-width="1.4" opacity="0.7"/>
+          <circle cx="6" cy="6.1" r="0.8" fill="#38bdf8"/>
+          <circle cx="8.6" cy="6.1" r="0.8" fill="#38bdf8"/>
+          <path d="M8.5 20h7M12 16v4" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="70" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#f1f5f9">ZachOS</text>
+
+    <!-- Language / Category Pill -->
+    <g transform="translate(301, 27)">
+      <rect width="107" height="24" rx="12" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1"/>
+      <circle cx="11" cy="12" r="3.5" fill="#38bdf8"/>
+      <text x="20" y="15.8" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">Portfolio OS</text>
+    </g>
+
+    <!-- Description -->
+    <text x="22" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#cbd5e1">Interactive retro desktop featuring Forg3d,</text>
+    <text x="22" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#94a3b8">MotionDeck Studio, ghstwrtr, Speedr &amp; more.</text>
+
+    <!-- Footer path -->
+    <line x1="22" y1="115" x2="406" y2="115" stroke="rgba(186, 230, 253, 0.22)" stroke-width="0.9"/>
+    <text x="22" y="133" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7dd3fc">zachofalltrade.com</text>
+    <text x="406" y="133" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#94a3b8">Open ↗</text>
+
+    <!-- Subtle falling snow inside card -->
+    <g><circle cx="137.1" cy="0" r="1.18" fill="#bae6fd" style="animation: snowC 16.88s linear -9.55s infinite;" />
+    <circle cx="325.8" cy="0" r="2.01" fill="#f8fafc" style="animation: snowB 12.71s linear -10.81s infinite;" />
+    <circle cx="232.8" cy="0" r="3.53" fill="#f8fafc" style="animation: snowA 7.00s linear -1.49s infinite;" />
+    <circle cx="375.1" cy="0" r="1.67" fill="#bae6fd" style="animation: snowC 16.74s linear -12.15s infinite;" />
+    <circle cx="31.9" cy="0" r="1.82" fill="#f8fafc" style="animation: snowB 11.98s linear -0.07s infinite;" />
+    <circle cx="136.9" cy="0" r="2.60" fill="#f8fafc" style="animation: snowA 9.27s linear -2.03s infinite;" />
+    <circle cx="53.5" cy="0" r="1.23" fill="#bae6fd" style="animation: snowC 17.54s linear -10.46s infinite;" />
+    <circle cx="361.6" cy="0" r="2.30" fill="#f8fafc" style="animation: snowB 12.40s linear -12.35s infinite;" />
+    <circle cx="269.0" cy="0" r="2.38" fill="#f8fafc" style="animation: snowA 6.33s linear -5.69s infinite;" />
+    <circle cx="233.6" cy="0" r="1.70" fill="#bae6fd" style="animation: snowC 15.72s linear -15.64s infinite;" />
+    <circle cx="175.4" cy="0" r="2.40" fill="#f8fafc" style="animation: snowB 12.38s linear -11.14s infinite;" /></g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="426.5" height="144.5" rx="16" fill="none" stroke="rgba(148, 197, 238, 0.24)" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,149 @@
+{
+  "profile": {
+    "name": "Zach G.",
+    "handle": "lildobber13",
+    "location": "Detroit, MI",
+    "badge_left": "DETROIT, MI  ·  WINTER EDITION",
+    "badge_right": "CURIOUS BUILDER",
+    "bio_line_1": "I've built a career (and a life) around curiosity.",
+    "bio_line_2": "I'm the kind of person who says \"yeah, I'll figure it out,\" and then actually does.",
+    "hero_tags": [
+      "TypeScript",
+      "Python",
+      "JavaScript",
+      "AI Tooling",
+      "Creative Web"
+    ],
+    "footer_title": "Stay curious. Stay warm.",
+    "footer_subtitle": "Explore more at zachofalltrade.com  ·  Detroit, MI"
+  },
+  "links": [
+    {
+      "id": "zachofalltrade",
+      "title": "zachofalltrade.com",
+      "subtitle": "ZachOS · Interactive Retro Desktop Portfolio",
+      "url": "https://zachofalltrade.com/",
+      "accent": "#38bdf8",
+      "icon": "desktop"
+    },
+    {
+      "id": "linkedin",
+      "title": "LinkedIn",
+      "subtitle": "Connect · linkedin.com/in/zachgilbert13",
+      "url": "https://www.linkedin.com/in/zachgilbert13/",
+      "accent": "#818cf8",
+      "icon": "linkedin"
+    },
+    {
+      "id": "instagram",
+      "title": "Never Ending Backlog",
+      "subtitle": "Instagram · @theneverendingbacklog",
+      "url": "https://www.instagram.com/theneverendingbacklog/",
+      "accent": "#f472b6",
+      "icon": "instagram"
+    },
+    {
+      "id": "repos",
+      "title": "All Repositories",
+      "subtitle": "Browse public builds · github.com/lildobber13",
+      "url": "https://github.com/lildobber13?tab=repositories",
+      "accent": "#34d399",
+      "icon": "code"
+    }
+  ],
+  "projects": [
+    {
+      "id": "zachos",
+      "name": "ZachOS",
+      "tag": "Portfolio OS",
+      "accent": "#38bdf8",
+      "desc_1": "Interactive retro desktop featuring Forg3d,",
+      "desc_2": "MotionDeck Studio, ghstwrtr, Speedr & more.",
+      "footer": "zachofalltrade.com",
+      "url": "https://zachofalltrade.com/",
+      "icon": "desktop"
+    },
+    {
+      "id": "case-spinner",
+      "name": "case_spinner",
+      "tag": "JavaScript",
+      "accent": "#fbbf24",
+      "desc_1": "Get a client. Get a problem. Fix it with AI.",
+      "desc_2": "Interactive challenge generator for AI problem-solving.",
+      "footer": "lildobber13/case_spinner",
+      "url": "https://github.com/lildobber13/case_spinner",
+      "icon": "gamepad"
+    },
+    {
+      "id": "tokenizer",
+      "name": "Tokenizer",
+      "tag": "Python",
+      "accent": "#34d399",
+      "desc_1": "A simple tool to make files more token-friendly",
+      "desc_2": "and cleaner for AI prompts and workflows.",
+      "footer": "lildobber13/Tokenizer",
+      "url": "https://github.com/lildobber13/Tokenizer",
+      "icon": "spark"
+    },
+    {
+      "id": "trail-app",
+      "name": "trail-app",
+      "tag": "TypeScript",
+      "accent": "#60a5fa",
+      "desc_1": "Modern TypeScript web app for exploring trails,",
+      "desc_2": "deployed live at trail-app-ten.vercel.app.",
+      "footer": "lildobber13/trail-app",
+      "url": "https://github.com/lildobber13/trail-app",
+      "icon": "compass"
+    },
+    {
+      "id": "speedr",
+      "name": "speedr",
+      "tag": "TypeScript",
+      "accent": "#818cf8",
+      "desc_1": "Focused TypeScript application featured in ZachOS,",
+      "desc_2": "built for speed and crisp, clean utility.",
+      "footer": "lildobber13/speedr",
+      "url": "https://github.com/lildobber13/speedr",
+      "icon": "bolt"
+    },
+    {
+      "id": "ibmsum",
+      "name": "IBMsum",
+      "tag": "HTML / Web",
+      "accent": "#f472b6",
+      "desc_1": "An IBM-flavored Lorem Ipsum generator built",
+      "desc_2": "for prototypes, mockups, and playful placeholders.",
+      "footer": "lildobber13/IBMsum",
+      "url": "https://github.com/lildobber13/IBMsum",
+      "icon": "terminal"
+    }
+  ],
+  "stack": {
+    "row_1": [
+      { "label": "TypeScript", "color": "#38bdf8" },
+      { "label": "Python", "color": "#34d399" },
+      { "label": "JavaScript", "color": "#fbbf24" },
+      { "label": "HTML & CSS", "color": "#f472b6" },
+      { "label": "Modern Web", "color": "#818cf8" }
+    ],
+    "row_2": [
+      { "label": "AI Workflows", "color": "#2dd4bf" },
+      { "label": "Retro / Creative UI", "color": "#60a5fa" },
+      { "label": "Rapid Prototyping", "color": "#a78bfa" },
+      { "label": "3D Printing & Making", "color": "#fb923c" }
+    ]
+  },
+  "stats_default": {
+    "public_repos": 14,
+    "total_stars": 0,
+    "followers": 1,
+    "languages": [
+      { "name": "TypeScript", "pct": 52, "color": "#38bdf8" },
+      { "name": "Python", "pct": 18, "color": "#34d399" },
+      { "name": "JavaScript", "pct": 16, "color": "#fbbf24" },
+      { "name": "HTML", "pct": 14, "color": "#f472b6" }
+    ],
+    "updated_label": "Auto-syncs nightly via GitHub Actions"
+  }
+}

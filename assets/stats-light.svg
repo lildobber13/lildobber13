@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 174" width="900" height="174" role="img" aria-label="GitHub Winter Telemetry">
+  <defs>
+    <clipPath id="statsClip">
+      <rect x="0.5" y="0.5" width="899" height="173" rx="18"/>
+    </clipPath>
+    <clipPath id="langBarClip">
+      <rect x="0" y="0" width="374" height="10" rx="5"/>
+    </clipPath>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f9fe"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="statsGlow" cx="12%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 44px); }
+      50%  { transform: translate(-9px, 87px); }
+      75%  { transform: translate(13px, 130px); opacity: 0.88; }
+      100% { transform: translate(-4px, 198px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 44px); }
+      55%  { transform: translate(10px, 87px); }
+      80%  { transform: translate(-8px, 130px); opacity: 0.68; }
+      100% { transform: translate(6px, 198px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 87px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 198px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#statsClip)">
+    <rect width="900" height="174" fill="url(#statsBg)"/>
+    <rect width="900" height="174" fill="url(#statsGlow)"/>
+
+    <text x="28" y="34" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#0284c7">WINTER TELEMETRY  //  GITHUB SNAPSHOT</text>
+    <text x="872" y="34" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#64748b">Auto-syncs nightly via GitHub Actions</text>
+
+    <!-- Metric Tiles -->
+    <g transform="translate(28, 52)"><rect width="128" height="94" rx="14" fill="rgba(255, 255, 255, 0.82)" stroke="rgba(14, 116, 144, 0.18)" stroke-width="1.1"/><circle cx="18" cy="22" r="4" fill="#38bdf8"/><text x="29" y="26" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">PUBLIC REPOS</text><text x="18" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">14</text></g><g transform="translate(170, 52)"><rect width="128" height="94" rx="14" fill="rgba(255, 255, 255, 0.82)" stroke="rgba(14, 116, 144, 0.18)" stroke-width="1.1"/><circle cx="18" cy="22" r="4" fill="#fbbf24"/><text x="29" y="26" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">TOTAL STARS</text><text x="18" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">0</text></g><g transform="translate(312, 52)"><rect width="128" height="94" rx="14" fill="rgba(255, 255, 255, 0.82)" stroke="rgba(14, 116, 144, 0.18)" stroke-width="1.1"/><circle cx="18" cy="22" r="4" fill="#34d399"/><text x="29" y="26" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">FOLLOWERS</text><text x="18" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">1</text></g>
+
+    <!-- Top Languages Card -->
+    <g transform="translate(454, 52)">
+      <rect width="418" height="94" rx="14" fill="rgba(255, 255, 255, 0.82)" stroke="rgba(14, 116, 144, 0.18)" stroke-width="1.1"/>
+      <text x="22" y="21" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#64748b">TOP LANGUAGES</text>
+      <g transform="translate(22, 30)">
+        <rect width="374" height="10" rx="5" fill="rgba(15, 23, 42, 0.08)"/>
+        <g clip-path="url(#langBarClip)">
+          <rect x="0.0" y="0" width="194.5" height="10" fill="#38bdf8"/><rect x="194.5" y="0" width="67.3" height="10" fill="#34d399"/><rect x="261.8" y="0" width="59.8" height="10" fill="#fbbf24"/><rect x="321.6" y="0" width="52.4" height="10" fill="#f472b6"/>
+        </g>
+      </g>
+      <g transform="translate(22, 6)">
+        <g transform="translate(0, 56)"><circle cx="5" cy="-4" r="4" fill="#38bdf8"/><text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#0f172a">TypeScript</text><text x="172" y="0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">52%</text></g><g transform="translate(192, 56)"><circle cx="5" cy="-4" r="4" fill="#34d399"/><text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#0f172a">Python</text><text x="172" y="0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">18%</text></g><g transform="translate(0, 76)"><circle cx="5" cy="-4" r="4" fill="#fbbf24"/><text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#0f172a">JavaScript</text><text x="172" y="0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">16%</text></g><g transform="translate(192, 76)"><circle cx="5" cy="-4" r="4" fill="#f472b6"/><text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#0f172a">HTML</text><text x="172" y="0" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">14%</text></g>
+      </g>
+    </g>
+
+    <g><circle cx="214.0" cy="0" r="1.31" fill="#7dd3fc" style="animation: snowC 14.21s linear -3.83s infinite;" />
+    <circle cx="307.1" cy="0" r="2.28" fill="#ffffff" style="animation: snowB 12.65s linear -11.54s infinite;" />
+    <circle cx="556.6" cy="0" r="2.81" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.01s linear -6.96s infinite;" />
+    <circle cx="824.3" cy="0" r="1.48" fill="#7dd3fc" style="animation: snowC 17.33s linear -1.79s infinite;" />
+    <circle cx="659.3" cy="0" r="2.44" fill="#ffffff" style="animation: snowB 8.51s linear -5.47s infinite;" />
+    <circle cx="309.0" cy="0" r="3.06" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.38s linear -4.25s infinite;" />
+    <circle cx="196.8" cy="0" r="1.35" fill="#7dd3fc" style="animation: snowC 16.89s linear -13.88s infinite;" />
+    <circle cx="525.7" cy="0" r="1.63" fill="#ffffff" style="animation: snowB 11.24s linear -6.48s infinite;" />
+    <circle cx="80.6" cy="0" r="3.01" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.96s linear -5.40s infinite;" />
+    <circle cx="446.7" cy="0" r="1.38" fill="#7dd3fc" style="animation: snowC 13.01s linear -5.71s infinite;" />
+    <circle cx="204.3" cy="0" r="2.11" fill="#ffffff" style="animation: snowB 8.90s linear -1.58s infinite;" />
+    <circle cx="843.7" cy="0" r="3.27" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 7.88s linear -6.98s infinite;" />
+    <circle cx="825.7" cy="0" r="1.21" fill="#7dd3fc" style="animation: snowC 17.92s linear -17.77s infinite;" />
+    <circle cx="122.0" cy="0" r="2.35" fill="#ffffff" style="animation: snowB 8.65s linear -8.45s infinite;" />
+    <circle cx="525.5" cy="0" r="2.64" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 6.93s linear -0.07s infinite;" />
+    <circle cx="623.1" cy="0" r="1.56" fill="#7dd3fc" style="animation: snowC 15.85s linear -6.11s infinite;" />
+    <circle cx="584.0" cy="0" r="2.05" fill="#ffffff" style="animation: snowB 10.33s linear -4.12s infinite;" />
+    <circle cx="313.2" cy="0" r="3.18" fill="#ffffff" stroke="rgba(14,116,144,0.22)" stroke-width="0.6" style="animation: snowA 8.20s linear -2.92s infinite;" />
+    <circle cx="486.2" cy="0" r="1.35" fill="#7dd3fc" style="animation: snowC 15.66s linear -0.84s infinite;" />
+    <circle cx="730.4" cy="0" r="1.86" fill="#ffffff" style="animation: snowB 11.12s linear -10.36s infinite;" /></g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="172.5" rx="18" fill="none" stroke="rgba(2, 132, 199, 0.20)" stroke-width="1.3"/>
+</svg>

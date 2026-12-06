@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 146" width="428" height="146" role="img" aria-label="IBMsum — HTML / Web">
+  <defs>
+    <clipPath id="projClip">
+      <rect x="0.5" y="0.5" width="427" height="145" rx="16"/>
+    </clipPath>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1727"/>
+      <stop offset="100%" stop-color="#102137"/>
+    </linearGradient>
+    <radialGradient id="projGlow" cx="92%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFrost" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#f8fafc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    @keyframes snowA {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      10%  { opacity: 0.92; }
+      25%  { transform: translate(11px, 36px); }
+      50%  { transform: translate(-9px, 73px); }
+      75%  { transform: translate(13px, 110px); opacity: 0.88; }
+      100% { transform: translate(-4px, 170px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0%   { transform: translate(0px, -18px); opacity: 0; }
+      12%  { opacity: 0.72; }
+      30%  { transform: translate(-12px, 36px); }
+      55%  { transform: translate(10px, 73px); }
+      80%  { transform: translate(-8px, 110px); opacity: 0.68; }
+      100% { transform: translate(6px, 170px); opacity: 0; }
+    }
+    @keyframes snowC {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      15%  { opacity: 0.48; }
+      50%  { transform: translate(7px, 73px); }
+      85%  { opacity: 0.44; }
+      100% { transform: translate(-6px, 170px); opacity: 0; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#projClip)">
+    <rect width="428" height="146" fill="url(#projBg)"/>
+    <rect width="428" height="146" fill="url(#projGlow)"/>
+    <rect x="0" y="0" width="428" height="2.4" fill="url(#topFrost)"/>
+
+    <!-- Icon + Project Name -->
+    <rect x="20" y="20" width="38" height="38" rx="10" fill="rgba(255, 255, 255, 0.05)" stroke="#f472b6" stroke-opacity="0.36" stroke-width="1.1"/>
+    <g transform="translate(27, 27)">
+      <rect x="3" y="4.5" width="18" height="15" rx="2.5" fill="none" stroke="#f472b6" stroke-width="1.8"/>
+          <path d="M7.5 10l2.8 2.4-2.8 2.4M12.5 15h4" fill="none" stroke="#f472b6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="70" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2" fill="#f1f5f9">IBMsum</text>
+
+    <!-- Language / Category Pill -->
+    <g transform="translate(315, 27)">
+      <rect width="93" height="24" rx="12" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(186, 230, 253, 0.16)" stroke-width="1"/>
+      <circle cx="11" cy="12" r="3.5" fill="#f472b6"/>
+      <text x="20" y="15.8" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">HTML / Web</text>
+    </g>
+
+    <!-- Description -->
+    <text x="22" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#cbd5e1">An IBM-flavored Lorem Ipsum generator built</text>
+    <text x="22" y="101" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" fill="#94a3b8">for prototypes, mockups, and playful placeholders.</text>
+
+    <!-- Footer path -->
+    <line x1="22" y1="115" x2="406" y2="115" stroke="rgba(186, 230, 253, 0.22)" stroke-width="0.9"/>
+    <text x="22" y="133" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7dd3fc">lildobber13/IBMsum</text>
+    <text x="406" y="133" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#94a3b8">Open ↗</text>
+
+    <!-- Subtle falling snow inside card -->
+    <g><circle cx="100.0" cy="0" r="1.62" fill="#bae6fd" style="animation: snowC 17.31s linear -11.13s infinite;" />
+    <circle cx="413.0" cy="0" r="1.81" fill="#f8fafc" style="animation: snowB 8.85s linear -3.16s infinite;" />
+    <circle cx="295.7" cy="0" r="2.99" fill="#f8fafc" style="animation: snowA 6.80s linear -5.54s infinite;" />
+    <circle cx="61.2" cy="0" r="1.19" fill="#bae6fd" style="animation: snowC 16.16s linear -15.33s infinite;" />
+    <circle cx="87.4" cy="0" r="1.84" fill="#f8fafc" style="animation: snowB 11.96s linear -4.86s infinite;" />
+    <circle cx="361.9" cy="0" r="2.39" fill="#f8fafc" style="animation: snowA 8.56s linear -6.83s infinite;" />
+    <circle cx="29.6" cy="0" r="1.60" fill="#bae6fd" style="animation: snowC 17.37s linear -3.82s infinite;" />
+    <circle cx="162.2" cy="0" r="2.40" fill="#f8fafc" style="animation: snowB 12.54s linear -9.25s infinite;" />
+    <circle cx="151.4" cy="0" r="2.52" fill="#f8fafc" style="animation: snowA 9.33s linear -7.28s infinite;" />
+    <circle cx="201.4" cy="0" r="1.46" fill="#bae6fd" style="animation: snowC 17.65s linear -12.45s infinite;" />
+    <circle cx="46.9" cy="0" r="1.97" fill="#f8fafc" style="animation: snowB 10.81s linear -8.91s infinite;" /></g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="426.5" height="144.5" rx="16" fill="none" stroke="rgba(148, 197, 238, 0.24)" stroke-width="1.3"/>
+</svg>
